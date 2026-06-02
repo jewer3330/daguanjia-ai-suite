@@ -1,0 +1,6 @@
+d9ae3c0b8b86b4f3ea00891ebc0b88a0541aadca11aef1d4841564fbb98e9da6  daguanjia-client-0.1.0.tar.gz
+611b5c46c32b8aa69490dba766a3fbaefb266dec4107e2fb472506fce237af47  daguanjia-service-0.1.0.tar.gz
+13bc7155f4215b7eaeab1ef12c984dbe63fd3d5ea832cfe655f552942e6df5cd  daguanjia-ai-config-0.1.0.tar.gz
+7493fac176af2bb47399fb40f6d96603168951d697295a7609da1f67e6b9430f  daguanjia-ai-suite-0.1.0.tar.gz
+11ffb3b824270eacbbe7179cd31a90bc2dcf172cfb5318f66334baf07d8effab  daguanjia-client-macos-0.1.0.dmg
+04f8a5b0c28b5ee8bee4cdeebf2830f5cd987741712ba22acf869d4475e566b9  daguanjia-client-android-0.1.0-debug.apk

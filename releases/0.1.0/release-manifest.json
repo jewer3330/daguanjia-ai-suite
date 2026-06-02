@@ -1,0 +1,53 @@
+{
+  "name": "daguanjia-ai-suite",
+  "version": "0.1.0",
+  "edition": "starter",
+  "description": "Deployable AI community assistant package for small teams and creators.",
+  "required_tools": [
+    "docker",
+    "docker compose"
+  ],
+  "included_services": [
+    "astrbot",
+    "web-demo"
+  ],
+  "optional_services": [
+    "bridge"
+  ],
+  "primary_platforms": [
+    "QQ official via AstrBot",
+    "Web demo"
+  ],
+  "planned_platforms": [
+    "Telegram",
+    "WeCom",
+    "Discord",
+    "Feishu/Lark"
+  ],
+  "entrypoints": {
+    "combined_install": "./install.sh",
+    "client_install": "./client/install-client.sh",
+    "client_local_install": "./client/install-local-client.sh",
+    "client_macos_build": "./scripts/build-macos-client.sh",
+    "client_android_build": "./scripts/build-android-client.sh",
+    "client_open": "./deployment/open-client.sh",
+    "service_install": "./server/install-service.sh",
+    "service_verify": "./deployment/verify-service.sh",
+    "ai_config_install": "./ai-config/install-ai-config.sh",
+    "ai_configure": "./deployment/configure-ai.sh",
+    "deployment_start": "./deployment/up.sh",
+    "deployment_stop": "./deployment/down.sh",
+    "deployment_status": "./deployment/status.sh",
+    "deployment_logs": "./deployment/logs.sh",
+    "deployment_verify": "./deployment/verify.sh"
+  },
+  "package_bodies": [
+    "daguanjia-client",
+    "daguanjia-service",
+    "daguanjia-ai-config"
+  ],
+  "secret_files": [
+    ".env",
+    "data/bridge/codex_qq_bridge.token"
+  ]
+}

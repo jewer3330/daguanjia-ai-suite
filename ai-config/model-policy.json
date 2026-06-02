@@ -1,0 +1,28 @@
+{
+  "default_text_model": {
+    "provider": "configured-by-deployment",
+    "model": "",
+    "temperature": 0.4,
+    "max_output_tokens": 1200
+  },
+  "voice": {
+    "enabled": true,
+    "engine": "edge",
+    "sample_rate": 24000,
+    "max_chars": 120,
+    "private_voice": false
+  },
+  "retrieval": {
+    "enabled": false,
+    "source_dir": "knowledge"
+  },
+  "safety": {
+    "handoff_on_uncertainty": true,
+    "blocked_topics": [
+      "medical diagnosis",
+      "legal advice",
+      "financial advice",
+      "refund dispute final decision"
+    ]
+  }
+}

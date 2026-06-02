@@ -1,0 +1,16 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.daguanjia.ai.client"
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "com.daguanjia.ai.client"
+        minSdk 23
+        targetSdk 36
+        versionCode 1
+        versionName "0.1.0"
+    }
+}

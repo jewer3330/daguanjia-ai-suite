@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>大管家 AI 群助手</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f7f9;
+      --ink: #17202e;
+      --muted: #607086;
+      --line: #d8dee8;
+      --panel: #fff;
+      --accent: #0f766e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+    }
+    main {
+      width: min(960px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 40px 0;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      align-items: center;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--line);
+    }
+    h1 { margin: 0; font-size: 28px; letter-spacing: 0; }
+    .tag { color: var(--accent); font-weight: 650; }
+    .grid {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+      padding: 16px;
+      min-height: 118px;
+    }
+    h2 { margin: 0 0 8px; font-size: 16px; }
+    p { margin: 0; color: var(--muted); line-height: 1.6; }
+    .panel {
+      margin-top: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+      padding: 16px;
+    }
+    @media (max-width: 720px) {
+      header { display: block; }
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>大管家 AI 群助手</h1>
+        <p>FAQ、公告、日报、语音回复和人工转接。</p>
+      </div>
+      <div class="tag">Client V0.1</div>
+    </header>
+    <section class="grid">
+      <div class="card">
+        <h2>社群接待</h2>
+        <p>自动处理重复问题，新问题转人工。</p>
+      </div>
+      <div class="card">
+        <h2>运营内容</h2>
+        <p>生成公告、日报、活动文案和常见回复。</p>
+      </div>
+      <div class="card">
+        <h2>角色表达</h2>
+        <p>支持人设语气、语音回复和后续 Live2D 展示。</p>
+      </div>
+    </section>
+    <section class="panel">
+      <p>服务端连接后，这里可升级成客户后台、聊天面板或 Live2D 展示页。</p>
+    </section>
+  </main>
+</body>
+</html>

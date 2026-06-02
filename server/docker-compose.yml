@@ -1,0 +1,58 @@
+services:
+  astrbot:
+    image: soulter/astrbot:latest
+    container_name: daguanjia-astrbot
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    ports:
+      - "${ASTRBOT_BIND:-127.0.0.1:6185}:6185"
+      - "${ASTRBOT_WS_BIND:-127.0.0.1:6199}:6199"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    volumes:
+      - ./data/astrbot:/AstrBot/data
+      - /etc/localtime:/etc/localtime:ro
+
+  bridge:
+    image: node:22-bookworm-slim
+    container_name: daguanjia-bridge
+    profiles:
+      - bridge
+    restart: unless-stopped
+    working_dir: /app
+    command:
+      - node
+      - codex_qq_bridge.mjs
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8765"
+      - --token-file
+      - /data/bridge/codex_qq_bridge.token
+      - --ledger-file
+      - /logs/runs.jsonl
+      - --cwd
+      - /workspace
+    ports:
+      - "${BRIDGE_BIND:-127.0.0.1:8765}:8765"
+    env_file:
+      - .env
+    volumes:
+      - ./app:/app:ro
+      - ./data:/data
+      - ./logs:/logs
+      - ./workspace:/workspace
+
+  web-demo:
+    image: nginx:1.27-alpine
+    container_name: daguanjia-web-demo
+    restart: unless-stopped
+    ports:
+      - "${WEB_DEMO_BIND:-127.0.0.1:8780}:80"
+    volumes:
+      - ./web:/usr/share/nginx/html:ro
+
+networks:
+  default:
+    name: daguanjia-ai-suite

@@ -1,0 +1,9 @@
+{
+  "package": "daguanjia-service",
+  "version": "0.1.0",
+  "services": ["astrbot", "web-demo"],
+  "optional_profiles": ["bridge"],
+  "requires": ["docker", "docker compose"],
+  "config_mounts": ["config", "knowledge"],
+  "state_dirs": ["data", "logs", "workspace"]
+}

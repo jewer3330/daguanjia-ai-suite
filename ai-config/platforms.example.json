@@ -1,0 +1,26 @@
+{
+  "qq": {
+    "enabled": true,
+    "allowed_sender_ids": [],
+    "allowed_group_ids": [],
+    "handle_prefix": "",
+    "voice_reply": true
+  },
+  "web": {
+    "enabled": true
+  },
+  "telegram": {
+    "enabled": false,
+    "bot_token_env": "TELEGRAM_BOT_TOKEN"
+  },
+  "wecom": {
+    "enabled": false
+  },
+  "discord": {
+    "enabled": false,
+    "bot_token_env": "DISCORD_BOT_TOKEN"
+  },
+  "lark": {
+    "enabled": false
+  }
+}

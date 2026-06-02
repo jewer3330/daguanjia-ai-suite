@@ -1,0 +1,22 @@
+# Local indexes and caches
+.codegraph/
+.DS_Store
+
+# Runtime/deployment state
+deployment/
+data/
+logs/
+workspace/
+.env
+*.token
+
+# Android/Gradle build caches
+.gradle/
+client/android/.gradle/
+client/android/build/
+client/android/app/build/
+packages/release/
+
+# Temporary local install outputs
+*.tmp
+*.log

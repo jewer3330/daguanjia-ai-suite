@@ -1,0 +1,40 @@
+{
+  "package": "daguanjia-client",
+  "version": "0.1.0",
+  "targets": {
+    "web": {
+      "status": "ready",
+      "entry": "web/index.html",
+      "served_by": "daguanjia-service:web-demo",
+      "default_url": "http://127.0.0.1:8780/"
+    },
+    "pwa": {
+      "status": "ready",
+      "entry": "web/index.html"
+    },
+    "desktop": {
+      "status": "macos-ready",
+      "installer_formats": ["dmg"],
+      "artifacts": ["packages/daguanjia-client-macos-0.1.0.dmg"],
+      "planned_formats": ["exe", "appimage"]
+    },
+    "android": {
+      "status": "debug-apk-ready",
+      "installer_formats": ["apk"],
+      "artifacts": ["packages/daguanjia-client-android-0.1.0-debug.apk"],
+      "source": "client/android",
+      "build_script": "scripts/build-android-client.sh",
+      "package_id": "com.daguanjia.ai.client",
+      "version_name": "0.1.0"
+    },
+    "ios": {
+      "status": "customer-account-required",
+      "installer_formats": ["testflight"]
+    }
+  },
+  "requires_service_api": true,
+  "runtime_config": {
+    "service_base_url_env": "DAGUANJIA_CLIENT_URL",
+    "fallback_file_preview": true
+  }
+}
