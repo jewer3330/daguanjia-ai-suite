@@ -20,3 +20,7 @@ packages/release/
 # Temporary local install outputs
 *.tmp
 *.log
+
+# Generated unpacked platform build folders
+packages/macos/
+packages/android/
